@@ -52,8 +52,8 @@
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
 
-const char* ssid = "ibrahim";       
-const char* password = "ibrahimy"; 
+const char* ssid = "wifi_ssid";       
+const char* password = "wifi_pass"; 
 
 WebServer server(80);
 
